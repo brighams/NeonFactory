@@ -1724,3 +1724,84 @@ Info 136  [12:39:46.833] response:
       "success": true
     }
 Perf 137  [12:39:46.834] 6::reloadProjects: async elapsed time (in milliseconds) 4.6875
+Err 138   [12:40:10.969] Process 1769805550862 heartbeat: "alive" 
+Err 139   [12:41:10.976] Process 1769805550862 heartbeat: "alive" 
+Err 140   [12:42:10.991] Process 1769805550862 heartbeat: "alive" 
+Info 141  [12:43:00.929] request:
+    {"sessionId":1769805550862,"seq":7,"type":"request","command":"reloadProjects","arguments":{}}
+Info 142  [12:43:00.929] reload projects.
+Info 143  [12:43:00.929] Before ensureProjectForOpenFiles:
+Info 144  [12:43:00.929] Open files: 
+Info 144  [12:43:00.929] After ensureProjectForOpenFiles:
+Info 145  [12:43:00.929] Open files: 
+Info 145  [12:43:00.929] After reloading projects..
+Info 146  [12:43:00.929] Open files: 
+Info 146  [12:43:00.929] response:
+    {
+      "seq": 0,
+      "type": "response",
+      "command": "reloadProjects",
+      "request_seq": 7,
+      "success": true
+    }
+Perf 147  [12:43:00.929] 7::reloadProjects: async elapsed time (in milliseconds) 0.3577
+Err 148   [12:43:10.997] Process 1769805550862 heartbeat: "alive" 
+Info 149  [12:43:14.597] request:
+    {"sessionId":1769805550862,"seq":8,"type":"request","command":"reloadProjects","arguments":{}}
+Info 150  [12:43:14.597] reload projects.
+Info 151  [12:43:14.597] Before ensureProjectForOpenFiles:
+Info 152  [12:43:14.597] Open files: 
+Info 152  [12:43:14.597] After ensureProjectForOpenFiles:
+Info 153  [12:43:14.597] Open files: 
+Info 153  [12:43:14.597] After reloading projects..
+Info 154  [12:43:14.597] Open files: 
+Info 154  [12:43:14.597] response:
+    {
+      "seq": 0,
+      "type": "response",
+      "command": "reloadProjects",
+      "request_seq": 8,
+      "success": true
+    }
+Perf 155  [12:43:14.597] 8::reloadProjects: async elapsed time (in milliseconds) 0.3619
+Err 156   [12:44:11.002] Process 1769805550862 heartbeat: "alive" 
+Err 157   [12:45:11.011] Process 1769805550862 heartbeat: "alive" 
+Err 158   [12:46:11.020] Process 1769805550862 heartbeat: "alive" 
+Err 159   [12:47:11.023] Process 1769805550862 heartbeat: "alive" 
+Err 160   [12:48:11.022] Process 1769805550862 heartbeat: "alive" 
+Err 161   [12:49:11.024] Process 1769805550862 heartbeat: "alive" 
+Err 162   [12:50:11.039] Process 1769805550862 heartbeat: "alive" 
+Err 163   [12:51:11.051] Process 1769805550862 heartbeat: "alive" 
+Err 164   [12:52:11.060] Process 1769805550862 heartbeat: "alive" 
+Err 165   [12:53:11.062] Process 1769805550862 heartbeat: "alive" 
+Err 166   [12:54:11.077] Process 1769805550862 heartbeat: "alive" 
+Err 167   [12:55:11.087] Process 1769805550862 heartbeat: "alive" 
+Err 168   [12:56:11.089] Process 1769805550862 heartbeat: "alive" 
+Err 169   [12:57:11.100] Process 1769805550862 heartbeat: "alive" 
+Err 170   [12:58:11.102] Process 1769805550862 heartbeat: "alive" 
+Err 171   [12:59:11.104] Process 1769805550862 heartbeat: "alive" 
+Err 172   [13:00:11.108] Process 1769805550862 heartbeat: "alive" 
+Err 173   [13:01:11.115] Process 1769805550862 heartbeat: "alive" 
+Err 174   [13:02:11.119] Process 1769805550862 heartbeat: "alive" 
+Err 175   [13:03:11.123] Process 1769805550862 heartbeat: "alive" 
+Err 176   [13:04:11.126] Process 1769805550862 heartbeat: "alive" 
+Err 177   [13:05:11.129] Process 1769805550862 heartbeat: "alive" 
+Info 178  [13:05:53.998] request:
+    {"sessionId":1769805550862,"seq":9,"type":"request","command":"reloadProjects","arguments":{}}
+Info 179  [13:05:53.998] reload projects.
+Info 180  [13:05:53.998] Before ensureProjectForOpenFiles:
+Info 181  [13:05:53.998] Open files: 
+Info 181  [13:05:53.998] After ensureProjectForOpenFiles:
+Info 182  [13:05:53.998] Open files: 
+Info 182  [13:05:53.998] After reloading projects..
+Info 183  [13:05:53.998] Open files: 
+Info 183  [13:05:53.999] response:
+    {
+      "seq": 0,
+      "type": "response",
+      "command": "reloadProjects",
+      "request_seq": 9,
+      "success": true
+    }
+Perf 184  [13:05:53.999] 9::reloadProjects: async elapsed time (in milliseconds) 0.3878
+Err 185   [13:06:11.139] Process 1769805550862 heartbeat: "alive" 
